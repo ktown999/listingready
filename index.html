@@ -16,6 +16,11 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="ListingReady — One product photo, every marketplace size">
 <meta name="twitter:description" content="Resize, watermark and name product photos for Etsy, Shopify, Gumroad, Instagram and SmartStore — entirely in your browser.">
+<meta property="og:image" content="https://ktown999.github.io/listingready/corebridge_card.png">
+<meta property="og:image:width" content="1080">
+<meta property="og:image:height" content="510">
+<meta property="og:image:alt" content="COREBRIDGE — your partner from the founder to the market">
+<meta name="twitter:image" content="https://ktown999.github.io/listingready/corebridge_card.png">
 <link rel="canonical" href="https://ktown999.github.io/listingready/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ff5b2e'/%3E%3Crect x='14' y='16' width='22' height='30' rx='3' fill='%23fff'/%3E%3Crect x='30' y='22' width='20' height='26' rx='3' fill='%23fff' opacity='.55'/%3E%3C/svg%3E">
 <style>
@@ -360,6 +365,8 @@ details p{margin-top:10px;font-size:14.5px;color:var(--body);max-width:700px}
 .foot-in .brand{font-size:15px}
 .foot-in .sep{margin-left:auto}
 .foot-brand{display:flex;flex-direction:column;gap:3px;margin-top:14px;padding-top:14px;border-top:1px solid var(--line);font-size:12px;color:var(--faint);line-height:1.6}
+.foot-brand .brand-logo{display:block;height:28px;width:auto;border-radius:7px;margin-bottom:6px}
+.cta-box .cta-logo{display:block;height:40px;width:auto;border-radius:8px;margin-bottom:12px}
 .foot-brand b{color:var(--ink);font-size:12.5px;letter-spacing:.02em}
 .foot-brand a{color:var(--muted);font-weight:600;text-decoration:none}
 .foot-brand a:hover{color:var(--flame-ink)}
@@ -911,15 +918,17 @@ details p{margin-top:10px;font-size:14.5px;color:var(--body);max-width:700px}
     <span data-i18n="foot.rights">© 2026 ListingReady</span>
   </div>
   <div class="wrap foot-brand">
+    <img class="brand-logo" src="corebridge_logo.png" alt="COREBRIDGE logo" width="39" height="28">
     <b>코어브릿지 COREBRIDGE</b>
     <span class="slogan" data-i18n="brand.slogan">대표님과 시장을 이어주는 핵심 파트너, 코어브릿지가 끝까지 책임지고 함께하겠습니다.</span>
-    <span class="contact">대표 <a href="tel:01022202409">010-2220-2409</a> · <a href="mailto:xxxu010@naver.com">xxxu010@naver.com</a></span>
+    <span class="contact" data-i18n-html="brand.contact">Contact <a href="tel:+821022202409">+82 10-2220-2409</a> · <a href="mailto:xxxu010@naver.com">xxxu010@naver.com</a></span>
   </div>
 </footer>
 
 <div class="cta-back" id="ctaModal" role="dialog" aria-modal="true" aria-labelledby="ctaTitle" hidden>
   <div class="cta-box">
     <button class="cta-x" type="button" id="ctaCloseX" aria-label="Close">✕</button>
+    <img class="cta-logo" src="corebridge_logo.png" alt="COREBRIDGE" width="55" height="40">
     <span class="cta-kicker" id="ctaKicker">PRO · BRAND WATERMARK &amp; BATCH</span>
     <h3 id="ctaTitle">ListingReady Pro</h3>
     <p class="cta-desc" id="ctaDesc"></p>
@@ -933,7 +942,7 @@ details p{margin-top:10px;font-size:14.5px;color:var(--body);max-width:700px}
       <button type="button" class="btn btn-ghost" id="ctaClose">Close</button>
     </div>
     <p class="cta-fine" id="ctaFine"></p>
-    <p class="cta-brand"><b>코어브릿지 COREBRIDGE</b> · 대표 <a href="tel:01022202409">010-2220-2409</a> · <a href="mailto:xxxu010@naver.com">xxxu010@naver.com</a></p>
+    <p class="cta-brand"><b>코어브릿지 COREBRIDGE</b> · <a href="tel:+821022202409">+82 10-2220-2409</a> · <a href="mailto:xxxu010@naver.com">xxxu010@naver.com</a></p>
   </div>
 </div>
 
@@ -1039,6 +1048,7 @@ details p{margin-top:10px;font-size:14.5px;color:var(--body);max-width:700px}
       'faq.a6': 'You get the .html file and a short quick-start. Save it anywhere — desktop, Drive, a USB stick — and open it with your browser. Updates arrive through the same download link.',
       'foot.tag': 'Listing images and listing copy, in one browser tab.', 'foot.rights': '© 2026 ListingReady',
       'brand.slogan': 'COREBRIDGE connects you with your market — and sees it through with you to the end.',
+      'brand.contact': 'Contact <a href="tel:+821022202409">+82 10-2220-2409</a> · <a href="mailto:xxxu010@naver.com">xxxu010@naver.com</a>',
 
       'preset.etsy': 'Etsy listing', 'preset.shopify': 'Shopify product', 'preset.gumroad': 'Gumroad cover', 'preset.ig': 'Instagram carousel', 'preset.smart': 'SmartStore main', 'preset.custom': 'Custom size',
       'preset.note.etsy': '4:3 · shortest side 2000px', 'preset.note.shopify': 'square · up to 2048px', 'preset.note.gumroad': '16:9 cover art', 'preset.note.ig': '4:5 portrait', 'preset.note.smart': 'square · 1000px', 'preset.note.custom': 'any size you type',
@@ -1141,6 +1151,7 @@ details p{margin-top:10px;font-size:14.5px;color:var(--body);max-width:700px}
       'faq.a6': 'HTML 파일과 짧은 시작 안내를 받습니다. 바탕화면, 드라이브, USB 어디에든 저장하고 브라우저로 열면 됩니다. 업데이트는 같은 다운로드 링크로 옵니다.',
       'foot.tag': '리스팅 이미지와 리스팅 문구를 브라우저 탭 하나에서.', 'foot.rights': '© 2026 ListingReady',
       'brand.slogan': '대표님과 시장을 이어주는 핵심 파트너, 코어브릿지가 끝까지 책임지고 함께하겠습니다.',
+      'brand.contact': '대표 <a href="tel:01022202409">010-2220-2409</a> · <a href="mailto:xxxu010@naver.com">xxxu010@naver.com</a>',
 
       'preset.etsy': 'Etsy 리스팅', 'preset.shopify': 'Shopify 상품', 'preset.gumroad': 'Gumroad 커버', 'preset.ig': '인스타그램 캐러셀', 'preset.smart': '스마트스토어 대표', 'preset.custom': '사용자 크기',
       'preset.note.etsy': '4:3 · 짧은 변 2000px', 'preset.note.shopify': '정사각 · 최대 2048px', 'preset.note.gumroad': '16:9 커버', 'preset.note.ig': '4:5 세로', 'preset.note.smart': '정사각 · 1000px', 'preset.note.custom': '직접 입력한 크기',
