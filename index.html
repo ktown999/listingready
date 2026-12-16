@@ -336,7 +336,6 @@ select.input{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xml
 .price-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:28px}
 .price-top{display:flex;align-items:baseline;gap:10px}
 .price{font-family:var(--serif);font-size:52px;line-height:1;color:var(--ink);letter-spacing:-.03em}
-.price-strike{font-size:17px;color:var(--faint);text-decoration:line-through}
 .price-note{font-size:13px;color:var(--muted);margin-top:6px}
 .price-card ul{list-style:none;padding:0;margin:18px 0 22px;display:flex;flex-direction:column;gap:9px}
 .price-card li{display:flex;gap:9px;font-size:14px;color:var(--body)}
@@ -839,8 +838,8 @@ details p{margin-top:10px;font-size:14.5px;color:var(--body);max-width:700px}
     </div>
     <div class="price-wrap">
       <div class="price-card">
-        <div class="price-top"><span class="price">$19</span><span class="price-strike">$29</span></div>
-        <div class="price-note" data-i18n="price.note">One-time payment · launch price $19 for the first buyers</div>
+        <div class="price-top"><span class="price">$19</span></div>
+        <div class="price-note" data-i18n="price.note">Launch $19 (regular $29 later) · One-time payment</div>
         <ul>
           <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span data-i18n="price.1">The full studio as a single offline HTML file</span></li>
           <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span data-i18n="price.2">All five marketplace presets + custom sizes</span></li>
@@ -1025,7 +1024,7 @@ details p{margin-top:10px;font-size:14.5px;color:var(--body);max-width:700px}
       'band.2': '<b>No limit</b> — a hundred exports cost the same as one.',
       'band.3': '<b>Yours to keep</b> — save the file, use it on any machine, in any browser, forever.',
       'price.kicker': 'Pricing', 'price.h2': 'Buy once. Export forever.', 'price.p': 'No seat count, no export credits, no monthly card that keeps charging while your shop is quiet.',
-      'price.note': 'One-time payment · regular price $29, launch price $19',
+      'price.note': 'Launch $19 (regular $29 later) · One-time payment',
       'price.1': 'The full studio as a single offline HTML file', 'price.2': 'All five marketplace presets + custom sizes', 'price.3': 'Listing copy generator (Etsy, Gumroad, SmartStore)', 'price.4': 'Lifetime updates, sent to the same download link', 'price.5': '14-day refund, no questions asked',
       'price.cta': 'Get ListingReady — $19', 'price.fine': 'Instant download · works offline · no account',
       'price.notConnected': 'Checkout opens soon — email us and we will send the secure payment link and download first.',
@@ -1129,7 +1128,7 @@ details p{margin-top:10px;font-size:14.5px;color:var(--body);max-width:700px}
       'band.2': '<b>제한 없음</b> — 100번 내보내도 1번과 같은 비용입니다.',
       'band.3': '<b>소장</b> — 파일을 저장해 어느 컴퓨터, 어느 브라우저에서든 계속 쓰세요.',
       'price.kicker': '가격', 'price.h2': '한 번 사고, 계속 내보내세요.', 'price.p': '좌석 수, 내보내기 크레딧, 장사가 잠잠할 때도 빠져나가는 월 요금이 없습니다.',
-      'price.note': '1회 결제 · 정가 $29, 런칭가 $19',
+      'price.note': '런칭 $19 (추후 정가 $29 예정) · 1회 결제',
       'price.1': '오프라인 HTML 파일 하나에 담긴 전체 스튜디오', 'price.2': '마켓 프리셋 5종 + 사용자 크기', 'price.3': '리스팅 문구 생성기 (Etsy·Gumroad·스마트스토어)', 'price.4': '같은 다운로드 링크로 계속 받는 업데이트', 'price.5': '14일 환불, 이유 묻지 않음',
       'price.cta': 'ListingReady 받기 — $19', 'price.fine': '즉시 다운로드 · 오프라인 사용 · 가입 없음',
       'price.notConnected': '결제 페이지를 준비 중입니다. 이메일로 문의해 주시면 결제 링크와 다운로드를 먼저 보내드립니다.',
